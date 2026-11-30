@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SINPAC: índice de TCCs de graduação dos repositórios institucionais | Projeto Industrial</title>
+<meta name="description" content="Projeto em desenvolvimento: índice de metadados e resumos de trabalhos de conclusão de curso de graduação, colhidos por OAI-PMH dos repositórios institucionais, com cobertura e lacunas declaradas.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SINPAC: índice de TCCs de graduação | Projeto Industrial">
+<meta property="og:description" content="Índice de metadados de TCCs de graduação dos repositórios institucionais. Em desenvolvimento.">
+<meta property="og:url" content="https://projetoindustrial.github.io/sinpac-site/">
+<meta name="theme-color" content="#08263d">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f6f8fb;--card:#fff;--tx:#14202e;--mut:#51606f;--bd:#d9e1ea;--ac:#12355b;--hl:#b87c00}
+:root[data-theme="dark"]{--bg:#0f1720;--card:#17222e;--tx:#e8eef5;--mut:#9fb0c1;--bd:#2a3a4a;--ac:#8fc0f0;--hl:#f2a900;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:900px;margin:0 auto;padding:20px 16px 48px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.top a.h{font-size:.85rem;color:var(--ac);text-decoration:none}
+h1{font-size:clamp(1.8rem,6vw,2.5rem);margin:6px 0 4px;color:var(--ac)}
+h2{font-size:1.2rem;margin:28px 0 8px;color:var(--ac)}
+.lead{color:var(--mut);margin:0 0 8px;font-size:1.05rem}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:1.2em}
+li{margin:0 0 6px}
+button{font:inherit;font-size:.85rem;color:var(--tx);background:var(--card);border:1px solid var(--bd);border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+.aviso{background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--hl);border-radius:12px;padding:12px 14px;margin:14px 0}
+.aviso b{color:var(--hl)}
+a{color:var(--ac)}
+footer{margin-top:30px;padding-top:14px;border-top:1px solid var(--bd);color:var(--mut);font-size:.85rem}
+</style>
+<!-- Casca compartilhada do Projeto Industrial (menu único em /shell/nav.json) -->
+<link rel="stylesheet" href="/shell/pi-shell.css">
+<script src="/shell/pi-shell.js" defer data-pi-mode="full" data-pi-active="sinpac-site"></script>
+</head>
+<body>
+<main class="w">
+<div class="top"><div><a class="h" href="https://projetoindustrial.github.io/">← Projeto Industrial</a><h1>SINPAC</h1></div><button id="tema" type="button" aria-label="Alternar tema claro e escuro">Tema escuro</button></div>
+<p class="lead">Índice de metadados e resumos de trabalhos de conclusão de curso (TCC) de graduação, reunidos a partir dos repositórios institucionais das universidades.</p>
+<div class="aviso"><b>Em desenvolvimento.</b> Esta página apresenta o projeto. Ainda não há registros publicados, e ela não publica dados pessoais.</div>
+
+<h2>O que é</h2>
+<p>Hoje, encontrar TCCs de graduação exige procurar repositório por repositório, e a cobertura de cada um é desigual. O SINPAC quer reunir em um só lugar os metadados que as universidades já expõem publicamente (título, ano, resumo e o endereço do trabalho no repositório de origem), dizendo com clareza o que cobre e o que não cobre.</p>
+<p>Cada registro apontará de volta para o repositório da instituição. O SINPAC não hospeda os PDFs dos trabalhos.</p>
+
+<h2>Como a coleta é feita</h2>
+<ul>
+<li>Pelo protocolo OAI-PMH, que os repositórios institucionais oferecem justamente para isso.</li>
+<li>De forma educada: uma requisição por vez, com intervalo entre elas, identificação do projeto no cabeçalho da requisição e respeito aos limites que o servidor indicar.</li>
+<li>Se um repositório bloquear a coleta ou exibir uma verificação anti-robô, a coleta para. O projeto não contorna bloqueios.</li>
+<li>Não baixa os arquivos dos trabalhos: só os metadados públicos e o resumo.</li>
+</ul>
+
+<h2>Escopo</h2>
+<p>O índice público se limita a trabalhos de graduação. Cada repositório será incluído conforme a licença e os termos de uso que ele declarar, e a cobertura e as lacunas de cada instituição serão informadas junto com os números.</p>
+
+<h2>Estado do projeto</h2>
+<ul>
+<li>Fase atual: planejamento e testes técnicos. Foram sondados 10 repositórios institucionais e feito um piloto de coleta em um deles.</li>
+<li>As contagens de TCC ainda são provisórias e dependem de validação manual, por isso não são divulgadas aqui.</li>
+<li>Antes de publicar qualquer registro, falta a revisão jurídica sobre licenças e dados pessoais.</li>
+</ul>
+
+<h2>Relacionados</h2>
+<p>Para cursos e matrículas da Rede Federal, veja o <a href="https://projetoindustrial.github.io/portal-rede-federal/">Portal Rede Federal</a>; para trilhas e carreiras industriais, o <a href="https://projetoindustrial.github.io/industriaedu/">IndústriaEDU</a>; para fontes abertas de dados, as <a href="https://projetoindustrial.github.io/fontes-industriais/">Fontes de dados industriais</a>. Índice geral: <a href="https://projetoindustrial.github.io/">Projeto Industrial</a>.</p>
+
+<footer>Projeto independente, de uso didático. Os metadados pertencem aos repositórios de origem e seguem as licenças e os termos de cada um.</footer>
+</main>
+<script>
+(function(){
+var r=document.documentElement,b=document.getElementById("tema"),t="light";
+try{t=localStorage.getItem("tema")==="dark"?"dark":"light"}catch(e){}
+function ap(x){r.setAttribute("data-theme",x);b.textContent=x==="dark"?"Tema claro":"Tema escuro"}
+ap(t);b.addEventListener("click",function(){t=t==="dark"?"light":"dark";ap(t);try{localStorage.setItem("tema",t)}catch(e){}});
+})();
+</script>
+</body>
+</html>
