@@ -1,0 +1,11 @@
+# SINPAC: índice de TCCs de graduação dos repositórios institucionais
+
+> Projeto em desenvolvimento: índice de metadados e resumos de trabalhos de conclusão de curso de graduação, colhidos por OAI-PMH dos repositórios institucionais, com cobertura e lacunas declaradas.
+
+## Páginas
+- [Página inicial](https://projetoindustrial.github.io/sinpac-site/): índice em desenvolvimento
+
+## Aviso
+Projeto em desenvolvimento: a cobertura e as lacunas estão declaradas na própria página. Confirme sempre na fonte original.
+
+Índice geral: [Projeto Industrial](https://projetoindustrial.github.io/)
